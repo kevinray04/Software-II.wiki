@@ -1,2 +1,2 @@
 ###Software II: Avance I
-###APlicación: VetGuide
+###Aplicación: VetGuide
