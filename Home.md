@@ -4,6 +4,7 @@
 ####Plan del Proyecto:
 
 * EDT:
+ [Click Aquí](https://docs.google.com/document/d/1PAEQyQc11hE3E8gabZw4b1t-N-lcemYVY0rovuJcsS4/edit)
 * GANTT:
 * Plan de riesgos:
 
