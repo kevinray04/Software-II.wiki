@@ -34,5 +34,14 @@
 ![VetGuide_Registro3](http://s4.postimg.org/7dyr3bzrx/Vet_Guide_Registro_Cliente3.png)
 ![VetGuide_RegistroPost](http://s10.postimg.org/9x1rkr56h/Vet_Guide_Registro_Post.png)
 
+#####Registro de Veterinarias:
+![VetGuide_RegitroVet0](http://s9.postimg.org/4iz7wn0kv/Vet_Guide_Registro_Veterinaria0.png)
+![VetGuide_RegistroVet1](http://s12.postimg.org/dkvaw49ul/Vet_Guide_Registro_Veterinaria1.png)
+![VetGuide_RegistroVet2](http://s13.postimg.org/nmdvstb53/Vet_Guide_Registro_Veterinaria2.png)
+![VetGuide_RegistroVet3](http://s28.postimg.org/wtpq0ly2l/Vet_Guide_Registro_Veterinaria3.png)
+![VetGuide_ResgistroVet4](http://s17.postimg.org/ftl5rese7/Vet_Guide_Registro_Veterinaria4.png)
+![VetGuide_RegistroVetPost](http://s9.postimg.org/x17no98dr/Vet_Guide_Registro_Veterinaria_Post.png)
+
+
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s2.postimg.org/ggwhom6cp/DCUS_Vet_Guide.png)
