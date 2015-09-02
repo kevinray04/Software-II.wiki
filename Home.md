@@ -42,6 +42,8 @@
 ![VetGuide_ResgistroVet4](http://s17.postimg.org/ftl5rese7/Vet_Guide_Registro_Veterinaria4.png)
 ![VetGuide_RegistroVetPost](http://s9.postimg.org/x17no98dr/Vet_Guide_Registro_Veterinaria_Post.png)
 
+#####Inicio de Clientes:
+![VetGuide_Inicio_Clientes](http://s8.postimg.org/c8cqqs279/Vet_Guide_Principal_Cliente.png)
 
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s2.postimg.org/ggwhom6cp/DCUS_Vet_Guide.png)
