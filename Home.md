@@ -7,7 +7,7 @@
  [Click Aquí](https://docs.google.com/document/d/1dkoNkGIgCQw5kUw4tiRw_MKQoyWXKfKrHHAQ39xWUBk/edit)
 * GANTT:
  [Click Aquí](https://docs.google.com/spreadsheets/d/1mqL__ItoVwyp6ll53_bq2S4wpj9nQZuL814P99Sl2HU/edit#gid=1191107677)
-* Plan de riesgos:![Plan de Riesgos](http://postimg.org/image/japbra3vp/)
+* Plan de riesgos:[Plan de Riesgos](http://postimg.org/image/japbra3vp/)
 
 ####Product Backlog:
 [Click Aquí](https://docs.google.com/spreadsheets/d/1pGQ9ur5ueG9Nsyxb5-j87Rid6CVDKLhDbtgYyEGVDvg/edit#gid=802419183)
