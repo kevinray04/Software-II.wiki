@@ -24,5 +24,15 @@
 
 ####Prototipos:
 
+#####Inicio:
+
+![VetGuide_Login](http://s17.postimg.org/kk7947h33/Vet_Guide_Intro.png)
+
+#####Registro de Usuarios:
+![VetGuide_Registro1](http://s15.postimg.org/kc5jzikfv/Vet_Guide_Registro1.png)
+![Vetguide_Registro2](http://s4.postimg.org/ica0liod9/Vet_Guide_Registro_Cliente2.png)
+![VetGuide_Registro3](http://s4.postimg.org/7dyr3bzrx/Vet_Guide_Registro_Cliente3.png)
+![VetGuide_RegistroPost](http://s10.postimg.org/9x1rkr56h/Vet_Guide_Registro_Post.png)
+
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s2.postimg.org/ggwhom6cp/DCUS_Vet_Guide.png)
