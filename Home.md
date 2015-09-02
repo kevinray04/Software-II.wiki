@@ -6,7 +6,7 @@
 * EDT:
  ![EDT](http://s2.postimg.org/qnl22gj5l/EDT.png)
 * GANTT:
- [Click Aquí](https://docs.google.com/spreadsheets/d/1mqL__ItoVwyp6ll53_bq2S4wpj9nQZuL814P99Sl2HU/edit#gid=1191107677)
+ ![Gantt](http://s10.postimg.org/frm7y3zll/Gantt.png)
 * Plan de riesgos:
 ![abc](http://s10.postimg.org/kprcto9vd/Plan_de_riesgos1.png)
 
