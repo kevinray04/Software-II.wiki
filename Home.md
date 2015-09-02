@@ -4,10 +4,13 @@
 ####Plan del Proyecto:
 
 * EDT:
+
  ![EDT](http://s2.postimg.org/qnl22gj5l/EDT.png)
 * GANTT:
+
  ![Gantt](http://s10.postimg.org/frm7y3zll/Gantt.png)
 * Plan de riesgos:
+
 ![abc](http://s10.postimg.org/kprcto9vd/Plan_de_riesgos1.png)
 
 ####Product Backlog:
