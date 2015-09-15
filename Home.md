@@ -78,5 +78,11 @@
 ![VetGuide_ReservarCita3](http://s27.postimg.org/tmagfhisz/Vet_Guide_Reservar_Cita3.png)
 ![VetGuide_ReservarCita4](http://s23.postimg.org/rsenih2i3/Vet_Guide_Reservar_Cita4.png)
 
+#####Emergencias:
+![](http://s16.postimg.org/rwlfcdy2t/Vet_Guide_Emergencias1.png)
+![](http://s24.postimg.org/v5bvdw2ol/Vet_Guide_Emergencias_O.png)
+![](http://s23.postimg.org/rfdvyf6uj/Vet_Guide_Emergencias2.png)
+![](http://s11.postimg.org/h27imepeb/Vet_Guide_Emergencias_L.png)
+
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s2.postimg.org/ggwhom6cp/DCUS_Vet_Guide.png)
