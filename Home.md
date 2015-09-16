@@ -87,5 +87,9 @@
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
 
-####Modelo Conceptual:
+####Modelo de Dominio:
 ![](http://s16.postimg.org/46nta0sdh/modelo_de_datos.png)
+
+####Actas de reunión Scrum Weekly:
+
+![Click Aquí](https://docs.google.com/spreadsheets/d/1TsAMeBdxQn2GDby9Xsw7iNvZbMmDpKQhp15u-JqM9jY/edit#gid=685485586)
