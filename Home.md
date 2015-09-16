@@ -86,3 +86,6 @@
 
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
+
+####Modelo Conceptual:
+![](http://s16.postimg.org/46nta0sdh/modelo_de_datos.png)
