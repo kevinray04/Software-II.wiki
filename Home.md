@@ -92,4 +92,4 @@
 
 ####Actas de reunión Scrum Weekly:
 
-![Click Aquí](https://docs.google.com/spreadsheets/d/1TsAMeBdxQn2GDby9Xsw7iNvZbMmDpKQhp15u-JqM9jY/edit#gid=685485586)
+[Click Aquí](https://docs.google.com/spreadsheets/d/1TsAMeBdxQn2GDby9Xsw7iNvZbMmDpKQhp15u-JqM9jY/edit#gid=685485586)
