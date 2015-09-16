@@ -5,22 +5,22 @@
 
 * EDT:
 
- ![EDT](http://s2.postimg.org/qnl22gj5l/EDT.png)
-[Click Aquí](https://docs.google.com/document/d/1dkoNkGIgCQw5kUw4tiRw_MKQoyWXKfKrHHAQ39xWUBk/edit)
+ ![EDT](http://s15.postimg.org/8iuikkuxn/EDT.png)
+[Click Aquí](https://drive.google.com/drive/folders/0BzuwAf771zQmQUdVNW5UNDMzSkk)
 * GANTT:
 
- ![Gantt](http://s10.postimg.org/frm7y3zll/Gantt.png)
-[Click Aquí](https://docs.google.com/spreadsheets/d/1mqL__ItoVwyp6ll53_bq2S4wpj9nQZuL814P99Sl2HU/edit)
+ ![Gantt](http://s30.postimg.org/5rg0zyh4h/Gantt.png)
+[Click Aquí](https://docs.google.com/spreadsheets/d/1c_tf0u1cWfDcjRfg5lZoIurPQAjHP2kypJyfNLQlqso/edit#gid=1191107677)
 * Plan de riesgos:
 
 ![abc](http://s10.postimg.org/kprcto9vd/Plan_de_riesgos1.png)
 [Click Aquí](https://docs.google.com/document/d/1QewNz7nqkBJyhFkZnjQfw1e8eEYT9Ubqb1hp3mQaWEI/edit)
 
 ####Product Backlog:
-[Click Aquí](https://docs.google.com/spreadsheets/d/1pGQ9ur5ueG9Nsyxb5-j87Rid6CVDKLhDbtgYyEGVDvg/edit#gid=802419183)
+[Click Aquí](https://docs.google.com/spreadsheets/d/14fQbgBHXUSb354Fqap6Km8cqPpwODGl-GUpzorBomoo/edit#gid=1711220795)
 
 ####Sprint Backlog:
-[Click Aquí](https://docs.google.com/spreadsheets/d/1pGQ9ur5ueG9Nsyxb5-j87Rid6CVDKLhDbtgYyEGVDvg/edit#gid=2141404168)
+[Click Aquí](https://docs.google.com/spreadsheets/d/14fQbgBHXUSb354Fqap6Km8cqPpwODGl-GUpzorBomoo/edit#gid=172270305)
 
 ####Prototipos:
 
