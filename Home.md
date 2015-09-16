@@ -93,3 +93,7 @@
 ####Actas de reunión Scrum Weekly:
 
 [Click Aquí](https://docs.google.com/spreadsheets/d/1TsAMeBdxQn2GDby9Xsw7iNvZbMmDpKQhp15u-JqM9jY/edit#gid=685485586)
+
+####Evidencia de Scrum Weekly:
+
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t34.0-12/12021776_10206126513895104_1069548502_n.jpg?oh=34f60d90816c92bc5d1fdaabff00fca3&oe=55FC8A11)
