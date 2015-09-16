@@ -13,8 +13,8 @@
 [Click Aquí](https://docs.google.com/spreadsheets/d/1c_tf0u1cWfDcjRfg5lZoIurPQAjHP2kypJyfNLQlqso/edit#gid=1191107677)
 * Plan de riesgos:
 
-![abc](http://s10.postimg.org/kprcto9vd/Plan_de_riesgos1.png)
-[Click Aquí](https://docs.google.com/document/d/1QewNz7nqkBJyhFkZnjQfw1e8eEYT9Ubqb1hp3mQaWEI/edit)
+![abc](http://s23.postimg.org/hzx8b48nv/Plan_de_riesgos.png)
+[Click Aquí](https://docs.google.com/document/d/1rEha7xsiclphT5LnN9sPKJJZoTGKwIMYnYFlFyAVlv4/edit)
 
 ####Product Backlog:
 [Click Aquí](https://docs.google.com/spreadsheets/d/14fQbgBHXUSb354Fqap6Km8cqPpwODGl-GUpzorBomoo/edit#gid=1711220795)
