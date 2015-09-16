@@ -85,4 +85,4 @@
 ![](http://s11.postimg.org/h27imepeb/Vet_Guide_Emergencias_L.png)
 
 ####Diagrama de Casos de Uso del Sistema:
-![VetGuide_DCUS](http://s2.postimg.org/ggwhom6cp/DCUS_Vet_Guide.png)
+![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
