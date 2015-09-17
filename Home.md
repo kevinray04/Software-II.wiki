@@ -107,7 +107,8 @@
 ![](http://s21.postimg.org/l2mkfbht3/Gestionar_Cuenta.png)
 
 ####Diagrama de Casos de Uso del Sistema:
-![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
+![VetGuide_DCUS](http://s4.postimg.org/6otih0izx/DCUS1.png)
+![](http://s17.postimg.org/kq6r6ocm7/DCUS2.png)
 
 
 ####Modelo de Dominio:
