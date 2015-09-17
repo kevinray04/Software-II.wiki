@@ -96,6 +96,16 @@
 
 ![](http://s16.postimg.org/71072hlt1/Hoja_Medica.png)
 
+#####Revisar Comentarios
+
+![](http://s24.postimg.org/4r6p3gced/Revisar_Comentarios.png)
+
+#####Gestionar Informacion de la empresa
+![](http://s30.postimg.org/qgu6c53xt/Gestionar_Informacion_Empresa.png)
+
+#####Gestonar Cuenta
+![](http://s21.postimg.org/l2mkfbht3/Gestionar_Cuenta.png)
+
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
 
