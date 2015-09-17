@@ -92,8 +92,13 @@
 
 ![](http://s1.postimg.org/wkah96j1b/servicios.png)
 
+#####Gestionar Hoja Medica
+
+![](http://s16.postimg.org/71072hlt1/Hoja_Medica.png)
+
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s21.postimg.org/3l6xgbd2f/DCUS.png)
+
 
 ####Modelo de Dominio:
 ![](http://s16.postimg.org/46nta0sdh/modelo_de_datos.png)
