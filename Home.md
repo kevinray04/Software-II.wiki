@@ -28,9 +28,14 @@
 
 ![VetGuide_Login](http://s17.postimg.org/kk7947h33/Vet_Guide_Intro.png)
 
-####Login Con Facebook
+#####Login Con Facebook
 
 ![](http://i.stack.imgur.com/nxbjQl.png)
+
+#####Olvido de contraseña:
+![](http://s7.postimg.org/q5uypnou3/Vet_Guide_Olvido1.png)
+![](http://s16.postimg.org/wnxahdm05/Vet_Guide_Olvido2.png)
+
 #####Registro de Usuarios:
 ![VetGuide_Registro1](http://s15.postimg.org/kc5jzikfv/Vet_Guide_Registro1.png)
 ![Vetguide_Registro2](http://s4.postimg.org/ica0liod9/Vet_Guide_Registro_Cliente2.png)
