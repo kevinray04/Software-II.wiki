@@ -114,9 +114,7 @@
 ![](http://s30.postimg.org/qgu6c53xt/Gestionar_Informacion_Empresa.png)
 
 ####Diagrama de Casos de Uso del Sistema:
-![VetGuide_DCUS](http://s4.postimg.org/6otih0izx/DCUS1.png)
-![](http://s17.postimg.org/kq6r6ocm7/DCUS2.png)
-
+![VetGuide_DCUS](http://s22.postimg.org/3z0rv8zsx/DCUS.png)
 
 ####Modelo de Dominio:
 ![](http://s15.postimg.org/xzke341m3/Vet_Guide_Modelo_Datos.png)
