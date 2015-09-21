@@ -53,14 +53,29 @@
 #####Inicio de Clientes:
 ![VetGuide_Inicio_Clientes](http://s8.postimg.org/c8cqqs279/Vet_Guide_Principal_Cliente.png)
 
-#####Personalización de Filtros:
-![VetGuide_Filtros](http://s7.postimg.org/5k2rupye3/Vet_Guide_Filtros.png)
-
 #####Explorar:
 ![VetGuide_Explorar](http://s10.postimg.org/45fxpqsxl/Vet_Guide_Explorar.png)
 
+#####Personalización de Filtros:
+![VetGuide_Filtros](http://s7.postimg.org/5k2rupye3/Vet_Guide_Filtros.png)
+
+#####Reservar Cita:
+![VetGuide_ReservarCita1](http://s3.postimg.org/hrl7kftib/Vet_Guide_Reservar_Cita1.png)
+![VetGuide_ReservarCita2](http://s12.postimg.org/h9gehuuhp/Vet_Guide_Reservar_Cita2.png)
+![VetGuide_ReservarCita3](http://s27.postimg.org/tmagfhisz/Vet_Guide_Reservar_Cita3.png)
+![VetGuide_ReservarCita4](http://s23.postimg.org/rsenih2i3/Vet_Guide_Reservar_Cita4.png)
+
+#####Evaluar veterinaria:
+![](http://s29.postimg.org/rx0czzfkn/comentario.png)
+
 #####Favoritos:
 ![VetGuide_Favoritos](http://s3.postimg.org/jcvdrlkwz/Vet_Guide_Favoritos.png)
+
+#####Perfil Veterinarias:
+![VetGuide_PerfilVet](http://s16.postimg.org/f176s7qzp/Vet_Guide_Perfil_Vet1.png)
+
+#####Gestionar Hoja Medica
+![](http://s16.postimg.org/71072hlt1/Hoja_Medica.png)
 
 #####Calendario:
 ![VetGuide_Calendario1](http://s2.postimg.org/wtnz6egvt/Vet_Guide_Calendario1.png)
@@ -77,14 +92,6 @@
 ![VetGuide_NuevoPerfil1](http://s8.postimg.org/szyiswjdx/Vet_Guide_Nuevo_Perfil1.png)
 ![VetGuide_NuevoPerfil2](http://s23.postimg.org/68exaji7f/Vet_Guide_Nuevo_Perfil2.png)
 
-#####Perfil Veterinarias:
-![VetGuide_PerfilVet](http://s16.postimg.org/f176s7qzp/Vet_Guide_Perfil_Vet1.png)
-
-#####Reservar Cita:
-![VetGuide_ReservarCita1](http://s3.postimg.org/hrl7kftib/Vet_Guide_Reservar_Cita1.png)
-![VetGuide_ReservarCita2](http://s12.postimg.org/h9gehuuhp/Vet_Guide_Reservar_Cita2.png)
-![VetGuide_ReservarCita3](http://s27.postimg.org/tmagfhisz/Vet_Guide_Reservar_Cita3.png)
-![VetGuide_ReservarCita4](http://s23.postimg.org/rsenih2i3/Vet_Guide_Reservar_Cita4.png)
 
 #####Emergencias:
 ![](http://s16.postimg.org/rwlfcdy2t/Vet_Guide_Emergencias1.png)
@@ -92,17 +99,13 @@
 ![](http://s23.postimg.org/rfdvyf6uj/Vet_Guide_Emergencias2.png)
 ![](http://s11.postimg.org/h27imepeb/Vet_Guide_Emergencias_L.png)
 
-#####Evaluar veterinaria:
 
-![](http://s29.postimg.org/rx0czzfkn/comentario.png)
 
 #####Servicios de veterinaria
 
 ![](http://s1.postimg.org/wkah96j1b/servicios.png)
 
-#####Gestionar Hoja Medica
 
-![](http://s16.postimg.org/71072hlt1/Hoja_Medica.png)
 
 #####Revisar Comentarios
 
