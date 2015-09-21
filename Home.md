@@ -116,7 +116,7 @@
 
 
 ####Modelo de Dominio:
-![](http://s16.postimg.org/46nta0sdh/modelo_de_datos.png)
+![](http://s15.postimg.org/xzke341m3/Vet_Guide_Modelo_Datos.png)
 
 ####Actas de reunión Scrum Weekly:
 
