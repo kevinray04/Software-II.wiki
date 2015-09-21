@@ -107,6 +107,9 @@
 #####Revisar Comentarios
 ![](http://s24.postimg.org/4r6p3gced/Revisar_Comentarios.png)
 
+####Ingresar nuevo veterinario
+![VetGuide_ResgistroVet4](http://s17.postimg.org/ftl5rese7/Vet_Guide_Registro_Veterinaria4.png)
+
 #####Gestionar Informacion de la empresa
 ![](http://s30.postimg.org/qgu6c53xt/Gestionar_Informacion_Empresa.png)
 
