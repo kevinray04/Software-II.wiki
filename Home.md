@@ -74,6 +74,9 @@
 #####Perfil Veterinarias:
 ![VetGuide_PerfilVet](http://s16.postimg.org/f176s7qzp/Vet_Guide_Perfil_Vet1.png)
 
+#####Servicios de veterinaria
+![](http://s1.postimg.org/wkah96j1b/servicios.png)
+
 #####Gestionar Hoja Medica
 ![](http://s16.postimg.org/71072hlt1/Hoja_Medica.png)
 
@@ -84,7 +87,7 @@
 ![vetGuide_Calendario4](http://s2.postimg.org/7lupn6k8p/Vet_Guide_Calendario4.png)
 ![VetGuide_Calendario5](http://s9.postimg.org/ra45ood67/Vet_Guide_Calendario5.png)
 
-#####Perfil:
+#####Gestionar Cuenta:
 ![Vet_Guide_Perfil1](http://s3.postimg.org/usxpit34z/Vet_Guide_Perfil1.png)
 ![Vet_Guide_Perfil2](http://s9.postimg.org/yq80o7q9b/Vet_Guide_Perfil2.png)
 
@@ -100,15 +103,7 @@
 ![](http://s11.postimg.org/h27imepeb/Vet_Guide_Emergencias_L.png)
 
 
-
-#####Servicios de veterinaria
-
-![](http://s1.postimg.org/wkah96j1b/servicios.png)
-
-
-
 #####Revisar Comentarios
-
 ![](http://s24.postimg.org/4r6p3gced/Revisar_Comentarios.png)
 
 #####Gestionar Informacion de la empresa
