@@ -90,6 +90,7 @@
 #####Gestionar Cuenta:
 ![Vet_Guide_Perfil1](http://s3.postimg.org/usxpit34z/Vet_Guide_Perfil1.png)
 ![Vet_Guide_Perfil2](http://s9.postimg.org/yq80o7q9b/Vet_Guide_Perfil2.png)
+![](http://s21.postimg.org/l2mkfbht3/Gestionar_Cuenta.png)
 
 #####Nuevo Perfil:
 ![VetGuide_NuevoPerfil1](http://s8.postimg.org/szyiswjdx/Vet_Guide_Nuevo_Perfil1.png)
@@ -108,9 +109,6 @@
 
 #####Gestionar Informacion de la empresa
 ![](http://s30.postimg.org/qgu6c53xt/Gestionar_Informacion_Empresa.png)
-
-#####Gestonar Cuenta
-![](http://s21.postimg.org/l2mkfbht3/Gestionar_Cuenta.png)
 
 ####Diagrama de Casos de Uso del Sistema:
 ![VetGuide_DCUS](http://s4.postimg.org/6otih0izx/DCUS1.png)
