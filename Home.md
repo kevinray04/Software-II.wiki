@@ -129,3 +129,6 @@
 
 ####Arquitectura en grande
 ![](http://s10.postimg.org/sah0lbz49/Captura.png)
+
+####Diagrama de secuencia de Registro de usuario
+![](http://s12.postimg.org/w9vokeeal/Registro_Usuario.jpg)
