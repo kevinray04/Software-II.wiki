@@ -126,3 +126,6 @@
 ####Evidencia de Scrum Weekly:
 
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t34.0-12/12021776_10206126513895104_1069548502_n.jpg?oh=34f60d90816c92bc5d1fdaabff00fca3&oe=55FC8A11)
+
+####Arquitectura en grande
+![](http://s10.postimg.org/sah0lbz49/Captura.png)
