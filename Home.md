@@ -125,7 +125,7 @@
 
 ####Evidencia de Scrum Weekly:
 
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t34.0-12/12021776_10206126513895104_1069548502_n.jpg?oh=34f60d90816c92bc5d1fdaabff00fca3&oe=55FC8A11)
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xla1/v/t34.0-12/12087338_10206236021992738_2143886903_n.jpg?oh=c87b89c9bed487799bbac50eff6a0620&oe=5617E445&__gda__=1444420104_4eab1966f4f8c67f517b8f86913cd7b6)
 
 ####Arquitectura en grande
 ![](http://s10.postimg.org/sah0lbz49/Captura.png)
