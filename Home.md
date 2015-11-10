@@ -9,7 +9,7 @@
 [Click Aquí](https://drive.google.com/drive/folders/0BzuwAf771zQmQUdVNW5UNDMzSkk)
 * GANTT:
 
- ![Gantt](http://s30.postimg.org/5rg0zyh4h/Gantt.png)
+ ![Gantt](http://s14.postimg.org/9x2bqnotd/Captura.jpg)
 [Click Aquí](https://docs.google.com/spreadsheets/d/1c_tf0u1cWfDcjRfg5lZoIurPQAjHP2kypJyfNLQlqso/edit#gid=1191107677)
 * Plan de riesgos:
 
