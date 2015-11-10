@@ -6,7 +6,7 @@
 * Sprint 2:
 
  ![SPRINT2-1](http://s13.postimg.org/iixx4kmxj/Sprint_2_1.jpg)
- ![SPRINT2-1](http://s29.postimg.org/y22pnsgyv/Sprint_2_2.jpg)
+ ![SPRINT2-1](http://s13.postimg.org/ok4st4obb/Sprint_2_2.jpg)
 [Click Aquí](https://docs.google.com/document/d/11Lm5tCVERWlejDXQlU5Q5buSP3PRwk-G2UWv2VrFqRA)
 * EDT:
 
