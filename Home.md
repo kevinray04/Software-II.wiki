@@ -3,6 +3,9 @@
 
 ####Plan del Proyecto:
 
+* Sprint 2:
+[Click Aquí](https://docs.google.com/document/d/11Lm5tCVERWlejDXQlU5Q5buSP3PRwk-G2UWv2VrFqRA)
+
 * EDT:
 
  ![EDT](http://s15.postimg.org/8iuikkuxn/EDT.png)
